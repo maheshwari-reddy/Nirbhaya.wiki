@@ -4,13 +4,13 @@ Now a day’s tracking a person’s mobility has become a crucial issue these da
 
 The main focus of this project is to get user location which includes details like latitude, longitude and altitude values along with the timestamp details etc.
 
-###AIM
+### AIM
 
 The basic aim of the system is to develop a low cost solution for GPS based women safety tracking system which can applied to various domains of the industrial and personal use just by using the very common mean i.e. mobile with android enabled. 
 
 The main objective of the system is to track the current location of the person which has an android enabled mobile by extracting the longitude and latitude of that target person. The primary objective of this system is to track the person and plot the location on real time system like Google map.
 
-###DESCRIPTION
+### DESCRIPTION
 
 At first user has to save some details. These details include: Email address and password of the user. Name and mobile number of the recipient to send a text message.
 Then initialize this app as a "widget”, so that a finger touch and shake of the mobile is enough to alert your recipient. The message includes the current position (latitude and longitude) of the victim. 
